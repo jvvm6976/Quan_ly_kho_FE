@@ -1,8 +1,8 @@
 import axios from 'axios';
 
 // Sử dụng backend chính
-const API_URL = 'http://localhost:5000/api';
-
+// const API_URL = 'http://localhost:5000/api';
+const API_URL='https://quanlykhobe.vercel.app';
 // Create axios instance
 const api = axios.create({
   baseURL: API_URL,
